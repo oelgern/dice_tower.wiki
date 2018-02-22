@@ -10,12 +10,26 @@ Constructed dice tower in play configuration shown with 19mm dice
 
 ## Why
 
-TODO: Finish this section
+The origins the dice tower project are in my paranoia and the attraction to the idea of diceware. See https://explainxkcd.com/wiki/index.php/936:_Password_Strength for an illustration and explanation.
 
-Inspiration
-https://www.xkcd.com/936/
+This led down the rabbit hole of having a physical book. See https://hackaday.com/2017/02/09/correct-horse-battery-staple-the-book/ for one such solution. I ended up printing my own and took the easy way out on the binding:
 
-Existing commercial solutions and their shortcomings
+<img src="https://github.com/oelgern/dice_tower/wiki/images/book.jpg" width=320>
+
+Now that I had a book I needed some dice. Did you know that dice aren't exactly random? See the following if you're really interested:
+ * https://www.insidescience.org/news/dice-rolls-are-not-completely-random
+ * https://www.dakkadakka.com/wiki/en/That's_How_I_Roll_-_A_Scientific_Analysis_of_Dice
+ * https://www.awesomedice.com/blog/353/d20-dice-randomness-test-chessex-vs-gamescience/
+
+After deciding on casino-style dice (translucent, sharp corners, and solid pips) I needed something to roll my dice fairly. This economical tower from e-bay looked like it should work:
+
+<img src="https://github.com/oelgern/dice_tower/wiki/images/cheap_tower.jpg" width=320>
+
+Economy dice tower shown with 16mm dice
+
+It turns out that it really isn't a good tower. I was able to manipulate a die such that I could throw a desired roll, through the tower, about one third of the time. This was due to the dice quite often not tumbling as they slid between baffles. As I desired the larger 19mm dice, I knew that this issue would be exacerbated.
+
+It turns out that nearly all of the readily available commercial dice towers either have a nearly identical design, are really flashy, or are rather expensive. After some time I came up with the idea of constructing my own out of PVC. The curved baffles would encourage tumbling, and as opposed to having only four baffles, I could have as many as I desired.
 
 <img src="https://github.com/oelgern/dice_tower/wiki/images/downward.jpg" width=480>
 
